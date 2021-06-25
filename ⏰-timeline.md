@@ -10,3 +10,6 @@
 
 0624(목)
 - RESTful API vs graphql 중 graphql로 택함
+
+0625(금)
+- docker-compose 머지
