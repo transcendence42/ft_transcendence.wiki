@@ -9,7 +9,4 @@
 - docker-compose, react 초기 설정
 
 0624(목)
-- RESTful API vs graphql 중 graphql로 택함
-
-0625(금)
-- docker-compose 머지
+- RESTful API vs graphql 중 graphql로 택함, graphql 문법
