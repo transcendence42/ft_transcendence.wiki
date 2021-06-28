@@ -1,5 +1,7 @@
 # rank()
 rank() 함수는 순위를 매겨주는 sql 함수입니다.
+`rank () over (order by <column>)`에서 column 순으로 정렬하여 매긴 순위를 출력합니다.
+
 ## 예제
 1. 테이블 생성
 ```
