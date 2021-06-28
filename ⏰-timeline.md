@@ -15,6 +15,7 @@
 0625(금)
 - front: chakra 포함해 cra 보일러 플레이트 재구성
 
+## 개발
 0628(월)
 - back: graphQL, postgresql, typeORM 초기 설정
 - front: 각 페이지별 react 코드 작성 시작
