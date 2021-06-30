@@ -15,6 +15,15 @@
 0625(금)
 - front: chakra 포함해 cra 보일러 플레이트 재구성
 
+0630(수)
+- atomic design 논의
+  - https://medium.com/backticks-tildes/visually-breaking-down-ui-components-using-atomic-design-part-1-476e1ddd73ca
+- 데이터 요청 논의
+  - data 호출 로직은 organisms에서 구성
+  - organisms 폴더구조
+    - query.tsx: data 호출 로직
+    - index.tsx: view 로직
+
 ## 개발
 0628(월)
 - back: graphQL, postgresql, typeORM 초기 설정
