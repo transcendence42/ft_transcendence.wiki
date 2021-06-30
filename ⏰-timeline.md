@@ -23,6 +23,7 @@
   - organisms 폴더구조
     - query.tsx: data 호출 로직
     - index.tsx: view 로직
+- interface, icon 따로 utils폴더내 파일로 분리
 
 ## 개발
 0628(월)
