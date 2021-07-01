@@ -28,7 +28,9 @@
 ## 개발
 0628(월)
 - back: graphQL, postgresql, typeORM 초기 설정
-- front: 각 페이지별 react 코드 작성 시작
+
+0628(월) ~ 0701(목)
+- front: 각 페이지별 react 코드 초안 작성
 
 0701(목) ~ 
 - back: 각 테이블 별 entity, input, resolver 등 작성
