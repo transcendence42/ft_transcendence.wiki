@@ -1,3 +1,8 @@
+- database 접속
+```
+psql database -U user
+```
+
 - user 검색
 ```
 database=> \du
