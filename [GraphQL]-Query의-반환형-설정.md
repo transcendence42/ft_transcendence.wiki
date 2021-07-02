@@ -4,7 +4,7 @@
 
 뚜둔 에러가 발생했다.
 
-<img src="https://user-images.githubusercontent.com/22424891/124224553-cc7bfe00-db40-11eb-9965-06b5862fcaf3.png" height="700px" />
+<img src="https://user-images.githubusercontent.com/22424891/124224553-cc7bfe00-db40-11eb-9965-06b5862fcaf3.png" height="400px" />
 
 userID에 해당하는 알람들을 받아오고 싶었다.
 
@@ -50,3 +50,5 @@ PP_400_userID: String!
   }
 ...
 ```
+
+<img src="https://user-images.githubusercontent.com/22424891/124224839-5c21ac80-db41-11eb-98ff-b92e64f2cefa.png" height="700px" />
