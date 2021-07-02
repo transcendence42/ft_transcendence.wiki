@@ -16,8 +16,8 @@ Column decorators
 @VersionColumn
 @Generated
 ```
+참고: [일부 번역한 한국어 블로그](https://yangeok.github.io/orm/2020/12/14/typeorm-decorators.html#createdatecolumn)
 
-- 한국어 블로그: https://yangeok.github.io/orm/2020/12/14/typeorm-decorators.html#createdatecolumn
 - interface column options: https://typeorm.delightful.studio/interfaces/_decorator_options_columnoptions_.columnoptions.html
 - validation decorator: https://github.com/typestack/class-validator#validation-decorators
 
