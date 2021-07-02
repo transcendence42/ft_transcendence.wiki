@@ -3,5 +3,6 @@
 - 공식 문서: https://github.com/typeorm/typeorm/blob/master/docs/decorator-reference.md
 - 한국어 블로그: https://yangeok.github.io/orm/2020/12/14/typeorm-decorators.html#createdatecolumn
 - interface column options: https://typeorm.delightful.studio/interfaces/_decorator_options_columnoptions_.columnoptions.html
+- class validator: https://github.com/typestack/class-validator#validation-errors
 
 ## GraphQL decorators
