@@ -1,8 +1,8 @@
 ## TypeORM decorators
 
 - 공식 문서: https://github.com/typeorm/typeorm/blob/master/docs/decorator-reference.md
-```
 데코레이터 예시
+```
 **Entity decorators**
 @Entity
 @ViewEntity
