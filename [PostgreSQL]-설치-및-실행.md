@@ -6,7 +6,7 @@
 설치가 끝난 뒤에는 아래 명령어로 환경 설정을 해줍니다.
 
 ```
-$ pg_ctl -D Users/<로그인 유저 이름>/.brew/var/postgres start
+$ pg_ctl -D /Users/<로그인 유저 이름>/.brew/var/postgres start
 ```
 `-D DATADIR` : data directory를 가리킵니다.
 
