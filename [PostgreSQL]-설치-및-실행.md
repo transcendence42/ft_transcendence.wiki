@@ -8,6 +8,7 @@
 ```
 $ pg_ctl -D Users/<로그인 유저 이름>/.brew/var/postgres start
 ```
+`-D DATADIR` : data directory를 가리킵니다.
 
 # 실행
 
