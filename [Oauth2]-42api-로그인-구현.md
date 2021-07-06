@@ -140,4 +140,5 @@ app.get('/auth/42/callback',
 ## Nest.js에서 Passport 사용하기
 위의 예시들은 express 기준이다. nest.js에서 어떻게 사용할지 알아보자.
 
-🔗 [Nest.js Authentication](https://docs.nestjs.com/security/authentication#implementing-passport-strategies)
+🔗 [Nest.js Authentication(en/docs)](https://docs.nestjs.com/security/authentication#implementing-passport-strategies)
+🔗 [위 문서를 일부 번역한 블로그(ko/blog)](https://velog.io/@junguksim/NestJS-%EB%85%B8%ED%8A%B8-3-Authentication)
