@@ -32,5 +32,6 @@
 0628(월) ~ 0701(목)
 - front: 각 페이지별 react 코드 초안 작성
 
-0701(목) ~ 
+0701(목) ~ 0706(화)
 - back: 각 테이블 별 entity, input, resolver 등 작성
+- front: graphql 쿼리문 작성
