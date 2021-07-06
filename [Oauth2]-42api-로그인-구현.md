@@ -138,7 +138,13 @@ app.get('/auth/42/callback',
 🔗 [Passport-42(en/official)](https://www.npmjs.com/package/passport-42)
 
 ## Nest.js에서 Passport 사용하기
-위의 예시들은 express 기준이다. nest.js에서 어떻게 사용할지 알아보자.
+위의 예시들은 express 기준이다. nest.js에서 어떻게 사용할지 알아보자. 우선 passport를 Nest 어플리케이션과 통합하려면 `@nestjs/passport` 모듈을 사용해야 한다. passport 는 다음과 같은 순서로 실행된다.
+- 인증서(username/password, JSON Web Token (JWT), or identity token from an Identity Provider 등)으로 유저를 인증한다
+- 인증 상태를 관리한다(JWT 같은 portable token 또는 express session을 통해)
+- 추후 라우트 핸들러에서의 사용을 위해 `Request` 오브젝트에 인증된 유저의 정보를 덧붙인다
+
+ 
 
 🔗 [Nest.js Authentication(en/docs)](https://docs.nestjs.com/security/authentication#implementing-passport-strategies)
 🔗 [위 문서를 일부 번역한 블로그(ko/blog)](https://velog.io/@junguksim/NestJS-%EB%85%B8%ED%8A%B8-3-Authentication)
+🔗 [Nest.js 공식 샘플 코드(en/github)](https://github.com/nestjs/nest/tree/master/sample/19-auth-jwt)
