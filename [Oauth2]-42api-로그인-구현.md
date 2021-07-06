@@ -148,3 +148,4 @@ app.get('/auth/42/callback',
 🔗 [Nest.js Authentication(en/docs)](https://docs.nestjs.com/security/authentication#implementing-passport-strategies)
 🔗 [위 문서를 일부 번역한 블로그(ko/blog)](https://velog.io/@junguksim/NestJS-%EB%85%B8%ED%8A%B8-3-Authentication)
 🔗 [Nest.js 공식 샘플 코드(en/github)](https://github.com/nestjs/nest/tree/master/sample/19-auth-jwt)
+🔗 [Nest.js에 Passport 설치 튜토리얼(en/youtube)](https://www.youtube.com/watch?v=vGafqCNCCSs)
