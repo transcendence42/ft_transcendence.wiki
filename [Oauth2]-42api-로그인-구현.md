@@ -94,6 +94,8 @@ passport.deserializeUser(function(id, done) {
   });
 });
 ```  
+🔗 [패스포트의 동작 원리와 인증 구현(ko/blog)](https://jeonghwan-kim.github.io/dev/2020/06/20/passport.html)<br>
+🔗 [Passport(en/official](http://www.passportjs.org/)<br>
 ## passport에서 OAuth2 설정하기 
 `passport-42`가 포괄하는 내용이므로, 아래부터는 `passport-42`의 문서를 기반으로 한 설명이다. 
 ### 어플리케이션 생성하기
@@ -133,6 +135,5 @@ app.get('/auth/42/callback',
   });
 ```
 
-🔗 [패스포트의 동작 원리와 인증 구현(ko/blog)](https://jeonghwan-kim.github.io/dev/2020/06/20/passport.html)<br>
-🔗 [Passport(en/official](http://www.passportjs.org/)<br>
+
 🔗 [Passport-42(en/official)](https://www.npmjs.com/package/passport-42)
