@@ -101,6 +101,38 @@ passport.deserializeUser(function(id, done) {
 
 42에 어플리케이션을 등록해야 한다. [42 Applications](https://profile.intra.42.fr/oauth/applications)에 어플리케이션을 등록하고, `UID`와 `SECRET`을 받아온다. 인증 후 리다이렉션 페이지도 설정한다.
 
+### strategy 설정하기
+42 인증 strategy는 42 계정과 Oauth2.0 토큰을 사용해 유저를 인증한다. 앞서 발행한 어플리케이션의 `UID`와 `SECRET`이 strategy를 생성할 때 사용된다. 이 strategy를 생성할 때 verify callback 또한 필요하다. verify callback은 access token, optional refresh token, 42 프로필의 `profile`도 받는다. verify callback이 인증을 완료하려면 `cb`를 불러야 한다. 
+```js
+var FortyTwoStrategy = require('passport-42').Strategy;
+ 
+passport.use(new FortyTwoStrategy({
+    clientID: FORTYTWO_APP_ID,
+    clientSecret: FORTYTWO_APP_SECRET,
+    callbackURL: "http://127.0.0.1:3000/auth/42/callback"
+  },
+  function(accessToken, refreshToken, profile, cb) {
+    User.findOrCreate({ fortytwoId: profile.id }, function (err, user) {
+      return cb(err, user);
+    });
+  }
+));
+```
+
+### 요청 인증하기 
+요청을 인증하기 위해 `passport.authenticate()`를 `42` strategy와 함께 사용한다. 다음은 Express 미들웨어에서의 예시다. 
+```js
+app.get('/auth/42',
+  passport.authenticate('42'));
+ 
+app.get('/auth/42/callback',
+  passport.authenticate('42', { failureRedirect: '/login' }),
+  function(req, res) {
+    // Successful authentication, redirect home.
+    res.redirect('/');
+  });
+```
+
 🔗 [패스포트의 동작 원리와 인증 구현(ko/blog)](https://jeonghwan-kim.github.io/dev/2020/06/20/passport.html)<br>
-🔗 [Passport(en/official](http://www.passportjs.org/)
-🔗 [Passport-42(en/official](https://www.npmjs.com/package/passport-42)
+🔗 [Passport(en/official](http://www.passportjs.org/)<br>
+🔗 [Passport-42(en/official)](https://www.npmjs.com/package/passport-42)
