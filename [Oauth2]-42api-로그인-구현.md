@@ -95,8 +95,11 @@ passport.deserializeUser(function(id, done) {
 });
 ```  
 ## passport에서 OAuth2 설정하기 
-`passport-42`가 포괄하는 내용이므로, 아래부터는 `passport-42`의 문서를 기반으로 한 설명입니다. 
+`passport-42`가 포괄하는 내용이므로, 아래부터는 `passport-42`의 문서를 기반으로 한 설명이다. 
+### 어플리케이션 생성하기
+<img width="1054" alt="Screen Shot 2021-07-06 at 5 23 32 PM" src="https://user-images.githubusercontent.com/61399588/124567556-15a0ba80-de7f-11eb-9465-be00ff4dd5c3.png">
 
+42에 어플리케이션을 등록해야 한다. [42 Applications](https://profile.intra.42.fr/oauth/applications)에 어플리케이션을 등록하고, `UID`와 `SECRET`을 받아온다. 인증 후 리다이렉션 페이지도 설정한다.
 
 🔗 [패스포트의 동작 원리와 인증 구현(ko/blog)](https://jeonghwan-kim.github.io/dev/2020/06/20/passport.html)<br>
 🔗 [Passport(en/official](http://www.passportjs.org/)
