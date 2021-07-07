@@ -35,3 +35,6 @@
 0701(목) ~ 0706(화)
 - back: 각 테이블 별 entity, input, resolver 등 작성
 - front: graphql 쿼리문 작성
+
+0707(수) ~
+- back: oauth2 로그인 구현 
