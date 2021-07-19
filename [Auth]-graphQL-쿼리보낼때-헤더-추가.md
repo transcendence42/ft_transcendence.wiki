@@ -6,3 +6,8 @@
 
 <img src="https://user-images.githubusercontent.com/22424891/125798553-6dd91a6a-fca6-4778-8e82-62753e44bb4a.png" height="150px"/>
 
+```
+{
+  "authorization": "bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhvbGVlIiwic3ViIjoiaG9sZWUiLCJpYXQiOjE2MjYzMzA2ODcsImV4cCI6MTYyNjkzNTQ4N30.GIqW2uCet6hIFUcTimCig4UzjXXLuQ5PRmfY7hzfyCA"
+}
+```
